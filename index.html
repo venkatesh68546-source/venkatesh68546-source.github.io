@@ -4,529 +4,473 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Venkatesh Sangar portfolio</title>
-<meta name="description" content="Venkatesh Sangar, Process Engineer in Monterrey, Mexico. Portfolio of quality, manufacturing and continuous improvement projects in IATF 16949 automotive manufacturing and industrial energy optimization.">
+<meta name="claude:search" content="A professional engineering portfolio website for a process engineer in automotive manufacturing. Visitors read case studies with photos of machine installation and tooling parts, before-and-after diagrams and cost charts, then a career timeline, skills and contact details. Clean white layout with dark result bands and blue accents. Also called a resume site, personal portfolio or engineering CV page.">
+<meta name="description" content="Venkatesh Sangar, Process Engineer in Monterrey, Mexico. Case studies in quality, manufacturing and continuous improvement from IATF 16949 automotive manufacturing and industrial energy optimization.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Venkatesh Sangar, Process Engineer">
-<meta property="og:description" content="Quality, manufacturing and continuous improvement projects: scrap elimination, mold tooling cost cuts, energy audits and new product launches.">
+<meta property="og:description" content="Case studies in scrap elimination, tooling cost reduction, machine commissioning and energy audits.">
 <meta property="og:url" content="https://venkateshsangar.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff4f00'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%230b0b0c'%3EVS%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b57d0'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EVS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--paper:light-dark(#ffffff,#1c1d20);--ink:light-dark(#0b0b0c,#eceef0);--mute:light-dark(#4b4f55,#a6aab0);--line:light-dark(#c8cace,#313338);--soft:light-dark(#dcdee1,#26282c);--acc:#ff4f00;--acct:light-dark(#b23600,#ff7b40);--steel:light-dark(#6f767e,#8d939a);--copper:#b8692f}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--alt:light-dark(#f5f5f3,#16191d);--ink:light-dark(#121417,#eceef1);--mute:light-dark(#545a62,#a3a9b1);--line:light-dark(#e1e2e4,#2a2e34);--acc:light-dark(#0b57d0,#82b1ff);--accbg:light-dark(#e9f0fd,#1a2840);--dark:#101317;--steel:light-dark(#6f767e,#8d949c);--copper:#b8692f;--bad:light-dark(#c5221f,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
-h1{font-size:clamp(38px,5vw,52px)}
-h2{font-size:clamp(28px,3.4vw,40px);max-width:24ch;margin-bottom:12px}
-h3{font-size:clamp(20px,2.1vw,25px);line-height:1.15}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--alt)}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(40px,5vw,52px)}
+h2{font-size:clamp(28px,3.2vw,38px);max-width:26ch}
+h3{font-size:clamp(21px,2.1vw,26px);line-height:1.2}
 p{margin:0 0 12px;max-width:68ch}
-a{color:inherit;text-underline-offset:3px}
+a{color:var(--acc);text-underline-offset:3px}
+img{max-width:100%;height:auto;display:block}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
-.scroll{overflow-x:auto}.scroll a{flex:none}
-.lede{font-size:17px;color:var(--mute);max-width:62ch}
+.kicker{font-size:15px;font-weight:600;color:var(--acc);margin:0 0 10px}
+.lede{font-size:18px;color:var(--mute);max-width:62ch}
+.head{margin-bottom:clamp(28px,4vw,48px)}
+.head p{margin-top:12px}
 
-/* header */
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
-.top>b{font-weight:600;white-space:nowrap}
-.top nav{display:flex;gap:2px}
-.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;font-weight:500}
-.top nav a:hover{background:var(--soft)}
+/* nav */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+.top b{display:block;font-weight:600;line-height:1.2}
+.top small{display:block;font-size:13px;color:var(--mute)}
+.top nav{display:flex;gap:2px;align-items:center}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap}
+.top nav a:hover{background:var(--alt)}
+.top nav a.cta{background:var(--acc);color:light-dark(#fff,#0f1114);margin-left:6px}
 @media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
-@media(max-width:560px){.top>b{display:none}}
+@media(max-width:640px){.top>div{display:none}.top nav a{padding:0 10px}}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0f1114)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
-.role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:14px 0 14px;line-height:1.3}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
-.facts li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;font-size:16px;line-height:1;font-family:inherit;text-decoration:none;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer}
-.btn.pri{background:var(--acc);border-color:var(--acc);color:#0b0b0c}
-.pic svg{display:block;width:100%;height:auto;max-height:540px}
-.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0 24px;margin-top:clamp(28px,4vw,48px)}
-.read div{border-top:2px solid var(--ink);padding:14px 0 10px}
-.read b{display:block;font-size:clamp(32px,3.4vw,44px);font-weight:600;line-height:1;letter-spacing:-.02em}
-.read b small{font-size:.5em;color:var(--acct);font-weight:600;margin-left:3px}
-.read span{display:block;font-size:14px;color:var(--mute);margin-top:8px;max-width:28ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero .sub{font-size:clamp(19px,2vw,22px);font-weight:500;margin:14px 0 16px;line-height:1.35;max-width:30ch}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;padding:0;margin:20px 0 26px;font-size:15px;color:var(--mute)}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.shot{margin:0}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.shot figcaption,figcaption{font-size:14px;color:var(--mute);margin-top:10px}
 
-/* projects */
-.paper{background:var(--paper)}
-.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(32px,4vw,52px);border-top:1px solid var(--line);align-items:start}
-@media(max-width:880px){.proj{grid-template-columns:minmax(0,1fr)}}
-.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);margin-bottom:10px}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--acc);color:#0b0b0c}
-dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px 18px;margin:18px 0}
-dt{font-weight:600}dd{margin:0}
-@media(max-width:520px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}}
-.res{background:var(--bg);border-radius:12px;padding:16px 18px}
-.res>p{margin:0;font-size:15px}
-.ks{display:flex;flex-wrap:wrap;gap:12px 30px;margin-bottom:10px}
-.ks b{display:block;font-size:30px;line-height:1.05;font-weight:600;letter-spacing:-.02em}
-.ks b small{font-size:.55em;color:var(--acct)}
-.ks span{font-size:14px;color:var(--mute)}
-.tools{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:14px 0 0}
+/* results band */
+.dark{background:var(--dark);color:#eef0f2}
+.res5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:24px 28px}
+.res5 div{border-left:2px solid #3b4250;padding-left:16px}
+.res5 b{display:block;font-size:clamp(32px,3.4vw,42px);font-weight:600;line-height:1;letter-spacing:-.02em}
+.res5 b small{font-size:.5em;font-weight:600;margin-left:3px;color:#a9c7ff}
+.res5 span{display:block;font-size:14px;color:#b9bec6;margin-top:10px;max-width:26ch}
+
+/* case studies */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line);align-items:start}
+.case.flip>.media{order:2}
+@media(max-width:880px){.case{grid-template-columns:minmax(0,1fr)}.case.flip>.media{order:0}}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute);margin-bottom:10px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--accbg);color:var(--acc)}
+.case h3{margin-bottom:14px}
+.blk{margin:16px 0 0}
+.blk h4{margin:0 0 4px;font-size:15px;font-weight:600}
+.blk p{margin:0;color:var(--ink)}
+.kpis{display:flex;flex-wrap:wrap;gap:14px 34px;margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
+.kpis b{display:block;font-size:28px;line-height:1.05;font-weight:600;letter-spacing:-.02em;color:var(--acc)}
+.kpis span{font-size:14px;color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:18px 0 0}
 .tools li{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:var(--mute)}
-figure{margin:0;background:var(--bg);border-radius:14px;padding:clamp(16px,2.4vw,28px)}
-figcaption{font-size:14px;color:var(--mute);margin-top:14px}
-figure svg{display:block;width:100%;height:auto}
+.panel{background:var(--alt);border-radius:14px;padding:clamp(16px,2.4vw,28px)}
+.panel svg{display:block;width:100%;height:auto}
 .fh{font-weight:600;margin:0 0 12px;font-size:15px}
-.fh+.bars{margin-bottom:22px}
+.photo{position:relative;margin:0}
+.photo img{border-radius:14px;width:100%}
+.photo .lab{position:absolute;top:12px;font-size:13px;font-weight:600;background:rgba(16,19,23,.78);color:#fff;padding:4px 10px;border-radius:6px}
+
+/* featured case */
+.feat{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.feat .top2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:28px}
+@media(max-width:880px){.feat .top2{grid-template-columns:minmax(0,1fr)}}
+.feat .top2 .kpis{margin:0;border:0;padding:0}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+@media(max-width:640px){.gal{grid-template-columns:minmax(0,1fr)}.gal img{aspect-ratio:4/3}}
 
 /* bars */
 .bars{display:grid;gap:9px}
-.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.bar{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
 .trk{display:flex;align-items:center;gap:8px;position:relative}
-.fill{flex:none;height:22px;border-radius:4px;width:calc(var(--w)*.74);background:var(--steel)}
+.fill{flex:none;height:22px;border-radius:4px;width:calc(var(--w)*.72);background:var(--steel)}
 .fill.cu{background:var(--copper)}
 .fill.ac{background:var(--acc)}
 .trk span{font-size:13px;white-space:nowrap;font-weight:600}
-.rng{position:relative;flex:none;height:22px;width:calc(var(--max)*.74)}
+.rng{position:relative;flex:none;height:22px;width:calc(var(--max)*.72)}
 .rng i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--steel)}
 .rng i+i{opacity:.4}
-.grp{display:grid;gap:4px;padding-block:4px}
-.grp .bar{grid-template-columns:6.2em minmax(0,1fr)}
-
-/* flow */
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px}
-.flow span{padding:7px 11px;border-radius:8px;background:var(--paper);border:1px solid var(--line);font-size:14px}
-.flow span.bad{border:2px solid var(--acc);font-weight:600}
-.flow span.ok{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.flow span{padding:7px 11px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:14px}
+.flow span.bad{border:2px solid var(--bad);font-weight:600}
+.flow span.ok{background:var(--acc);color:light-dark(#fff,#0f1114);border-color:var(--acc);font-weight:600}
 .flow em{font-style:normal;color:var(--mute)}
 .lbl{font-size:13px;color:var(--mute);margin:14px 0 6px}
-
-/* steam stack */
-.sb{display:flex;height:46px;border-radius:6px;overflow:hidden;gap:2px}
+.sb{display:flex;height:42px;border-radius:6px;overflow:hidden;gap:2px}
 .sb i{flex:0 0 var(--w);background:var(--steel)}
 .sb i:nth-child(1){background:var(--acc)}
 .sb i:nth-child(2){background:var(--ink)}
 .sbl{display:flex;gap:2px;margin-top:8px}
 .sbl span{flex:0 0 var(--w);font-size:13px;line-height:1.3;padding-right:6px}
 .sbl b{display:block;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:22px}
+.cards4 div{background:var(--alt);border-radius:12px;padding:20px}
+.cards4 b{display:block;font-size:32px;line-height:1;font-weight:600;letter-spacing:-.02em;margin-bottom:10px;color:var(--acc)}
+.cards4 p{margin:0;font-size:15px}
 
-/* launches */
-.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:20px}
-.lgrid div{background:var(--bg);border-radius:12px;padding:18px}
-.lgrid b{display:block;font-size:34px;line-height:1;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
-.lgrid p{margin:0;font-size:15px}
-.energy{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);padding-block:clamp(32px,4vw,52px);border-top:1px solid var(--line)}
-
-/* career */
-.scale{margin:28px 0 8px}
-.axis{position:relative;height:24px;font-size:13px;color:var(--mute)}
-.axis span{position:absolute;left:var(--l);transform:translateX(-50%)}
-.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
-.row{padding:12px 0;border-top:1px solid var(--line)}
-.row p{margin:0 0 6px;display:flex;flex-wrap:wrap;gap:2px 12px;max-width:none}
-.row p b{font-weight:600}
-.row p span{color:var(--mute);font-size:14px}
-.lane{position:relative;height:16px;border-radius:3px;background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 10%)}
-.lane i{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);background:var(--ink);border-radius:3px}
-.lane i.now{background:var(--acc)}
-.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px;margin-top:36px}
-.roles article{background:var(--paper);border-radius:14px;padding:clamp(18px,2.4vw,28px)}
-.roles .meta{margin:8px 0 12px}
-.roles ul{margin:0;padding-left:18px}
-.roles li{margin-bottom:6px}
+/* experience */
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:11em minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:1px solid var(--line)}
+@media(max-width:700px){.tl>li{grid-template-columns:minmax(0,1fr)}}
+.tl .when{font-size:15px;color:var(--mute);font-weight:500}
+.tl .when b{display:block;color:var(--ink);font-weight:600}
+.tl h3{font-size:22px}
+.tl .co{font-weight:500;color:var(--acc);margin:4px 0 10px}
+.tl ul{margin:10px 0 0;padding-left:18px}
+.tl li li{margin-bottom:6px}
 
 /* skills */
-.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 28px;margin-top:26px}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 30px}
 .kit h3{font-size:17px;margin-bottom:10px}
 .kit ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-.kit li{background:var(--bg);border-radius:6px;padding:4px 10px;font-size:14px}
-.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:start}
-@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.kit li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:14px}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:clamp(36px,5vw,56px);align-items:start}
+@media(max-width:880px){.split{grid-template-columns:minmax(0,1fr)}}
 .ct .bar{grid-template-columns:7.5em minmax(0,1fr)}
 .ct .trk{height:26px}
-.ct .fill{width:calc(var(--w)*.86);height:26px;background:var(--ink)}
-.ct .trk::after{content:"";position:absolute;left:68.8%;top:-5px;bottom:-5px;width:2px;background:var(--acc)}
-.ct .mk{height:20px}
-.ct .mk::after{display:none}
-.ct .mk em{position:absolute;left:68.8%;transform:translateX(-50%);font-style:normal;font-size:13px;font-weight:600;color:var(--acct);white-space:nowrap}
-.certs{list-style:none;margin:0;padding:0}
-.certs li{padding:12px 0;border-top:1px solid var(--line)}
-.certs li span{display:block;font-size:14px;color:var(--mute)}
+.ct .fill{width:calc(var(--w)*.86);height:24px;background:var(--acc)}
+.ct .trk::after{content:"";position:absolute;left:68.8%;top:-5px;bottom:-5px;width:2px;background:var(--ink);opacity:.55}
+.ct .mk{height:20px}.ct .mk::after{display:none}
+.ct .mk em{position:absolute;left:68.8%;transform:translateX(-50%);font-style:normal;font-size:13px;font-weight:600;color:var(--mute);white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:14px 0;border-top:1px solid var(--line)}
+.list li span{display:block;font-size:14px;color:var(--mute)}
 
 /* contact */
-.cta{background:var(--acc);color:#0b0b0c}
-.cta h2{max-width:30ch}
-.cta .btn{border-color:#0b0b0c}
-.cta .btn.dk{background:#0b0b0c;color:#fff}
-.cta p{font-size:17px}
-.mail{font-weight:600;font-size:18px;overflow-wrap:anywhere}
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
+.dark h2{color:#fff}
+.dark p{color:#c3c8cf}
+.dark .btn{background:transparent;color:#fff;border-color:#4a5260}
+.dark .btn:hover{border-color:#fff}
+.dark .btn.pri{background:#fff;color:#101317;border-color:#fff}
+.mail{font-size:clamp(18px,2vw,22px);font-weight:600;color:#fff;overflow-wrap:anywhere;margin:0 0 16px}
 footer{font-size:13px;color:var(--mute)}
-footer p{max-width:90ch;margin:0 0 6px}
-
-@keyframes spin{to{transform:rotate(360deg)}}
-.spin{transform-box:view-box;transform-origin:495px 238px;animation:spin 28s linear infinite}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spin{animation:none}}
+footer p{max-width:none;margin:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <header class="top">
-  <b>Venkatesh Sangar</b>
+  <div><b>Venkatesh Sangar</b><small>Process Engineer</small></div>
   <nav class="scroll" aria-label="Sections">
-    <a href="#projects">Projects</a><a href="#career">Career</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="cta" href="#contact">Contact</a>
   </nav>
 </header>
 
 <section class="band">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <h1>Venkatesh Sangar</h1>
-        <p class="role">Process Engineer · Quality, Manufacturing and Continuous Improvement</p>
-        <p class="lede">Process engineer with 3+ years of delivering cost savings and process improvements, first in industrial energy optimization and now in IATF 16949 automotive manufacturing. I take new parts from tooling trials and PPAP to stable mass production, and I run root cause and improvement projects that cut scrap, downtime and cost across rotational molding, blow molding, hot plate welding and assembly.</p>
-        <ul class="facts">
-          <li>Monterrey, Nuevo León, Mexico</li>
-          <li>Authorized to work in Mexico</li>
-          <li>Tier-1 automotive · IATF 16949</li>
-        </ul>
-        <div class="btns">
-          <a class="btn pri" href="#projects">See projects</a>
-          <a class="btn" href="https://www.linkedin.com/in/venkateshsangar" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="#contact">Contact</a>
-        </div>
-      </div>
-
-      <div class="pic">
-        <svg viewBox="0 0 640 470" role="img" aria-labelledby="hero-t">
-          <title id="hero-t">Illustration of a rotational molding machine: a carriage arm holds a mold inside a glowing oven while it turns on two axes, with the Cerro de la Silla mountain behind</title>
-          <defs>
-            <radialGradient id="heat" cx="50%" cy="52%" r="68%"><stop offset="0" stop-color="#ffb26b"/><stop offset=".45" stop-color="#ff6a1a"/><stop offset="1" stop-color="#8a2300"/></radialGradient>
-            <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f9fa"/><stop offset="1" stop-color="#a3a9b0"/></linearGradient>
-            <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfcfd"/><stop offset=".55" stop-color="#c2c7cd"/><stop offset="1" stop-color="#7c838b"/></linearGradient>
-            <linearGradient id="stl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#40444a"/><stop offset="1" stop-color="#25272b"/></linearGradient>
-            <linearGradient id="org" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a3a"/><stop offset="1" stop-color="#e04400"/></linearGradient>
-            <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ff4f00"/></marker>
-            <marker id="aw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ffffff"/></marker>
-          </defs>
-          <!-- far mountain -->
-          <path d="M0 330C40 318 80 300 118 276L168 214L196 238L226 196L262 128L286 112L306 150L330 176C356 196 390 214 430 228C500 252 570 270 640 282V404H0Z" style="fill:var(--soft)"/>
-          <!-- floor -->
-          <rect x="0" y="404" width="640" height="66" style="fill:var(--line)" opacity=".55"/>
-          <!-- oven -->
-          <path d="M360 404H630L640 432H384Z" fill="#000" opacity=".14"/>
-          <rect x="360" y="40" width="270" height="364" rx="6" fill="url(#stl)"/>
-          <rect x="360" y="40" width="270" height="5" rx="2" fill="#62676e"/>
-          <path d="M560 60h46M560 68h46M560 76h46" stroke="#5a5f66" stroke-width="3"/>
-          <text x="382" y="77" fill="#eceef0" font-size="19" font-weight="600" font-family="Geist,system-ui,sans-serif">Oven</text>
-          <rect x="380" y="92" width="230" height="292" rx="4" fill="url(#heat)"/>
-          <path d="M380 92h230l-14 14H394z" fill="#000" opacity=".28"/>
-          <path d="M380 92l14 14v264l-14 14z" fill="#000" opacity=".2"/>
-          <!-- carriage -->
-          <rect x="18" y="398" width="336" height="6" fill="#55595f"/>
-          <ellipse cx="125" cy="404" rx="104" ry="8" fill="#000" opacity=".16"/>
-          <rect x="40" y="300" width="170" height="86" rx="6" fill="url(#stl)"/>
-          <rect x="40" y="300" width="170" height="4" rx="2" fill="#666b72"/>
-          <circle cx="72" cy="391" r="12" fill="#1d1f22"/><circle cx="72" cy="391" r="4" fill="#9aa0a7"/>
-          <circle cx="178" cy="391" r="12" fill="#1d1f22"/><circle cx="178" cy="391" r="4" fill="#9aa0a7"/>
-          <text x="58" y="352" fill="#eceef0" font-size="15" font-weight="500" font-family="Geist,system-ui,sans-serif">Carriage</text>
-          <path d="M96 182h88a8 8 0 0 1 8 8v110H88V190a8 8 0 0 1 8-8z" fill="url(#org)"/>
-          <path d="M88 192a8 8 0 0 1 8-8h4v116h-12z" fill="#ff9a66" opacity=".7"/>
-          <path d="M176 182h8a8 8 0 0 1 8 8v110h-16z" fill="#000" opacity=".18"/>
-          <rect x="104" y="202" width="50" height="30" rx="3" fill="#1d1f22"/>
-          <circle cx="116" cy="217" r="4" fill="#ffffff"/><circle cx="130" cy="217" r="4" fill="#ff4f00"/><rect x="138" y="213" width="10" height="8" rx="1" fill="#9aa0a7"/>
-          <!-- arm -->
-          <rect x="190" y="223" width="214" height="24" rx="4" fill="url(#tube)"/>
-          <rect x="190" y="219" width="18" height="32" rx="3" fill="#2b2d31"/>
-          <text x="214" y="211" font-size="15" font-weight="500" font-family="Geist,system-ui,sans-serif" style="fill:var(--ink)">Arm</text>
-          <!-- major axis arrow around arm -->
-          <path d="M300 269A12 34 0 0 1 300 201" fill="none" stroke="#ff4f00" stroke-width="2" stroke-dasharray="4 4" opacity=".75"/>
-          <path d="M300 201A12 34 0 0 1 300 269" fill="none" stroke="#ff4f00" stroke-width="4" marker-end="url(#ah)"/>
-          <text x="300" y="296" text-anchor="middle" font-size="14" font-weight="500" font-family="Geist,system-ui,sans-serif" style="fill:var(--ink)">Major axis</text>
-          <!-- spider ring -->
-          <circle cx="495" cy="238" r="98" fill="none" stroke="#1d1f22" stroke-width="10"/>
-          <path d="M412 186A98 98 0 0 1 470 143" fill="none" stroke="#ffc9a3" stroke-width="2" opacity=".85"/>
-          <rect x="392" y="225" width="16" height="26" rx="2" fill="#1d1f22"/>
-          <!-- rotating mold -->
-          <g class="spin">
-            <path d="M495 145v35M495 296v35M402 238h35M553 238h35" stroke="#1d1f22" stroke-width="8"/>
-            <rect x="437" y="180" width="116" height="116" rx="16" fill="url(#alu)"/>
-            <path d="M437 238h116v42a16 16 0 0 1-16 16h-84a16 16 0 0 1-16-16z" fill="#000" opacity=".12"/>
-            <path d="M452 194h86v76a12 12 0 0 1-12 12h-62a12 12 0 0 1-12-12z" fill="none" stroke="#4b5057" stroke-width="2" stroke-dasharray="5 4"/>
-            <rect x="429" y="233" width="132" height="10" rx="2" fill="#6f767e"/>
-            <rect x="429" y="233" width="132" height="2" fill="#dde0e3"/>
-            <rect x="447" y="227" width="12" height="22" rx="2" fill="#1d1f22"/>
-            <rect x="489" y="227" width="12" height="22" rx="2" fill="#1d1f22"/>
-            <rect x="531" y="227" width="12" height="22" rx="2" fill="#1d1f22"/>
-            <path d="M450 182h90" stroke="#ffd2b0" stroke-width="2" opacity=".9"/>
-          </g>
-          <!-- minor axis arrow -->
-          <path d="M457 133A112 112 0 0 1 533 133" fill="none" stroke="#ffffff" stroke-width="3.5" marker-end="url(#aw)"/>
-          <text x="451" y="126" text-anchor="end" fill="#ffffff" font-size="14" font-weight="600" font-family="Geist,system-ui,sans-serif">Minor axis</text>
-          <text x="495" y="370" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Geist,system-ui,sans-serif">Mold with fuel tank</text>
-        </svg>
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Process Engineer · Monterrey, Mexico</p>
+      <h1>Venkatesh Sangar</h1>
+      <p class="sub">Quality, manufacturing and continuous improvement engineering for automotive production.</p>
+      <p class="lede">3+ years of delivering cost savings and process improvements, first in industrial energy optimization and now in IATF 16949 automotive manufacturing. I take new parts from tooling trials and PPAP to stable mass production, and I lead root cause and improvement projects that cut scrap, downtime and cost in rotational molding, blow molding, hot plate welding and assembly.</p>
+      <ul class="facts">
+        <li>Authorized to work in Mexico</li>
+        <li>Tier-1 automotive supplier</li>
+        <li>APQP · PPAP · PFMEA · SPC</li>
+      </ul>
+      <div class="btns">
+        <a class="btn pri" href="#work">View case studies</a>
+        <a class="btn" href="https://www.linkedin.com/in/venkateshsangar" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
-
-    <div class="read">
-      <div><b>≈10</b><span>improvement projects on scrap, cycle time, downtime and complaints</span></div>
-      <div><b>5–6<small>%</small></b><span>scrap from a cone-area bubble defect, eliminated at the root cause</span></div>
-      <div><b>89<small>%</small></b><span>lower mold bush cost, saving about 1.36 million MXN a year</span></div>
-      <div><b>5.7<small>t/day</small></b><span>of steam losses found in a single plant energy audit</span></div>
-      <div><b>3<small>weeks</small></b><span>to install a complete rotational molding machine from scratch</span></div>
-    </div>
+    <figure class="shot">
+      <img src="img/machine-commissioning.jpg" width="1600" height="1193" alt="A newly installed rotational molding machine on a factory floor: two carriage arms on a base ring, each holding large circular mold-mounting frames, in front of the oven">
+      <figcaption>A rotational molding machine I installed and commissioned in three weeks, Monterrey, 2025.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="band paper" id="projects">
-  <div class="wrap">
-    <h2>Projects that cut scrap, tooling cost and energy loss</h2>
-    <p class="lede">Each one starts from data on the shop floor, proves the root cause with a trial or measurement, and ends with a standard that holds.</p>
+<section class="band dark" aria-label="Key results">
+  <div class="wrap res5">
+    <div><b>≈10</b><span>improvement projects on scrap, cycle time, downtime and complaints</span></div>
+    <div><b>89<small>%</small></b><span>lower mold bush cost, saving about 1.36 million MXN a year</span></div>
+    <div><b>5–6<small>%</small></b><span>scrap from a cone-area defect, eliminated at the root cause</span></div>
+    <div><b>3<small>weeks</small></b><span>to install and commission a complete rotomolding machine</span></div>
+    <div><b>5.7<small>t/day</small></b><span>of steam losses found in a single plant energy audit</span></div>
+  </div>
+</section>
 
-    <!-- Project 1 -->
-    <article class="proj">
-      <div>
-        <div class="meta"><span>KUS Technology</span><span>Rotational molding</span><span>New product, 36.5-gallon off-highway fuel tank</span></div>
-        <h3>Bubble and leak defect at the tank cone eliminated by redesigning the mold insert</h3>
-        <dl>
-          <dt>Problem</dt><dd>About 5–6% of production was scrapped for bubbles and leaks where the two cone inserts meet, and the cone wall ran thin. Every startup also wasted 3–5 tanks while operators fine-tuned the air settings.</dd>
-          <dt>Root cause</dt><dd>The air amplifier at the top of the mold pushed air from the female insert straight onto the male insert's shoulder. The air was deflected sideways into the mating zone and trapped as bubbles.</dd>
-          <dt>Proof</dt><dd>Trial 1, current setup: bubbles confirmed. Trial 2, airflow reversed from male to female: no bubbles.</dd>
-          <dt>Action</dt><dd>Redesigned the insert geometry so the male insert sits above the female, reproducing the Trial 2 airflow inside the existing mold with no need to move the amplifier. Raised the design change with the tooling team, then ran production trials with leak inspection.</dd>
-        </dl>
-        <div class="res">
-          <div class="ks">
-            <div><b>0</b><span>bubble defects after the change</span></div>
-            <div><b>3–5</b><span>startup scrap tanks no longer lost</span></div>
-          </div>
-          <p>Defect removed permanently and the customer's requirements met. The new layout also lets the cone wall thickness be tuned without bubble risk.</p>
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Case studies</p>
+      <h2>Problems traced to the root cause, with measured results</h2>
+      <p class="lede">Each project starts from shop floor data, proves the cause with a trial or measurement, and ends with a standard that holds.</p>
+    </div>
+
+    <!-- featured: commissioning -->
+    <article class="feat">
+      <div class="top2">
+        <div>
+          <div class="meta"><span>KUS Technology</span><span>Equipment installation</span><span>2025</span></div>
+          <h3>Installed and commissioned a complete rotational molding machine in three weeks</h3>
+          <p style="margin-top:14px">I led the installation of a new rotational molding machine from scratch: assembling the carriage arms and mold-mounting frames on the base, lifting and fitting the oven sections, and taking the machine through commissioning, all within three weeks.</p>
         </div>
-        <ul class="tools"><li>Root cause analysis</li><li>Controlled trials</li><li>Mold insert design change</li><li>Leak testing</li><li>Customer quality</li></ul>
+        <div class="kpis">
+          <div><b>3 weeks</b><span>from empty floor to commissioned machine</span></div>
+          <div><b>From scratch</b><span>full mechanical installation</span></div>
+        </div>
       </div>
-      <figure>
-        <svg viewBox="0 0 560 356" role="img" aria-labelledby="cone-t">
-          <title id="cone-t">Cross-section of the cone inserts. Before: air flows from the female insert onto the male insert shoulder and is pushed into the mating zone, forming bubbles. After: with the male insert on top, air passes through the bore and escapes, and no bubbles form.</title>
-          <defs>
-            <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" style="fill:var(--paper)"/><path d="M0 0v9" style="stroke:var(--steel)" stroke-width="2"/></pattern>
-            <marker id="am" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ff4f00"/></marker>
-            <g id="ins">
-              <polygon points="0,0 96,0 96,110 40,110"/><polygon points="144,0 240,0 200,110 144,110"/>
-              <polygon points="20,250 110,250 110,114 104,114 98,124 52,124"/><polygon points="220,250 130,250 130,114 136,114 142,124 188,124"/>
-            </g>
-          </defs>
-          <g font-family="Geist,system-ui,sans-serif" font-size="13" style="fill:var(--ink)">
-            <text x="135" y="15" text-anchor="middle" font-weight="600" font-size="14">Before: female on top</text>
-            <text x="425" y="15" text-anchor="middle" font-weight="600" font-size="14">After: male on top</text>
-            <!-- before -->
-            <g transform="translate(15,62)">
-              <rect x="40" y="110" width="160" height="14" fill="#ff4f00" opacity=".28"/>
-              <use href="#ins" fill="url(#hatch)" style="stroke:var(--ink)" stroke-width="2"/>
-              <path d="M120 -34V104" stroke="#ff4f00" stroke-width="4" marker-end="url(#am)"/>
-              <path d="M110 112L66 117M130 112L174 117" stroke="#ff4f00" stroke-width="3" marker-end="url(#am)"/>
-              <g style="stroke:var(--ink)" stroke-width="1.5" fill="#fff"><circle cx="54" cy="117" r="4"/><circle cx="186" cy="117" r="4"/><circle cx="194" cy="118" r="3"/><circle cx="46" cy="118" r="3"/></g>
-              <text x="132" y="-22" style="fill:var(--ink)">Air amplifier</text>
-              <text x="48" y="58" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">Female</text>
-              <text x="48" y="200" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">Male</text>
-              <text x="120" y="284" text-anchor="middle" font-weight="600" style="fill:var(--acct)">Air forced into the joint: bubbles</text>
-            </g>
-            <!-- after -->
-            <g transform="translate(305,62)">
-              <g transform="translate(0,250) scale(1,-1)">
-                <use href="#ins" fill="url(#hatch)" style="stroke:var(--ink)" stroke-width="2"/>
-              </g>
-              <path d="M120 -34V262" stroke="#ff4f00" stroke-width="4" marker-end="url(#am)"/>
-              <text x="132" y="-22" style="fill:var(--ink)">Air amplifier</text>
-              <text x="48" y="64" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">Male</text>
-              <text x="48" y="206" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">Female</text>
-              <text x="120" y="284" text-anchor="middle" font-weight="600">Air passes through: no bubbles</text>
-            </g>
-          </g>
-        </svg>
-        <figcaption>Insert cross-section, redrawn from the root cause report. Swapping the inserts sends the air through the bore instead of into the joint.</figcaption>
-      </figure>
+      <div class="gal">
+        <figure><img src="img/install-arms.jpg" width="1000" height="850" loading="lazy" alt="Carriage arm towers assembled on the circular base ring"><figcaption>Carriage arms assembled on the base ring</figcaption></figure>
+        <figure><img src="img/install-oven-lift.jpg" width="1000" height="947" loading="lazy" alt="A crane lifting an insulated oven section into place beside the rotomolding machine"><figcaption>Oven section lifted into place by crane</figcaption></figure>
+        <figure><img src="img/install-oven.jpg" width="783" height="1000" loading="lazy" alt="The assembled oven with its sliding doors and floor rails fitted"><figcaption>Oven doors and rails fitted</figcaption></figure>
+      </div>
+      <ul class="tools"><li>Equipment installation</li><li>Commissioning</li><li>Project coordination</li><li>Rotational molding</li></ul>
     </article>
 
-    <!-- Project 2 -->
-    <article class="proj">
+    <!-- bush -->
+    <article class="case">
+      <div class="media">
+        <figure class="photo">
+          <img src="img/bush-copper-vs-steel.jpg" width="1400" height="770" loading="lazy" alt="Copper mold bushes on the left and the replacement steel bushes on the right, same three shapes">
+          <span class="lab" style="left:12px">Copper, before</span><span class="lab" style="left:calc(50% + 12px)">Steel, after</span>
+        </figure>
+        <div class="panel" style="margin-top:16px">
+          <p class="fh">Yearly bush cost, MXN</p>
+          <div class="bars">
+            <div class="bar"><span>Copper</span><div class="trk"><div class="fill cu" style="--w:100%"></div><span>1,524,640</span></div></div>
+            <div class="bar"><span>Steel</span><div class="trk"><div class="fill" style="--w:10.6%"></div><span>161,976</span></div></div>
+          </div>
+          <figcaption>A full set is 44 bushes of 16.5 mm, 132 of 27.5 mm and 72 of 30.5 mm: 152,464 MXN in copper against 53,992 in steel per change. US$ at about 18.7 MXN per dollar.</figcaption>
+        </div>
+      </div>
       <div>
         <div class="meta"><span>KUS Technology</span><span>Mold maintenance</span><span>Engineering change, 2026</span></div>
         <h3>Steel bushes last over three times longer and cut mold bush cost by 89%</h3>
-        <dl>
-          <dt>Problem</dt><dd>Copper bushes that hold the mold nut inserts wore oval from heat and load and had to be changed about 10 times a year. Inserts sank and misaligned, causing defects, rework and frequent mold downtime.</dd>
-          <dt>Insight</dt><dd>The bush only holds the nut insert in place by screw. That area has no heat transfer requirement, so a copper alloy was not needed and a change would not affect the process.</dd>
-          <dt>Action</dt><dd>Replaced copper with steel bushes, which are also 51–71% cheaper per piece, and costed the change across all 248 bushes in a full set of three sizes.</dd>
-        </dl>
-        <div class="res">
-          <div class="ks">
-            <div><b>10 → 3</b><span>bush changes a year, 70% fewer</span></div>
-            <div><b>1,362,664<small> MXN</small></b><span>saved a year, about US$72,870</span></div>
-            <div><b>89<small>%</small></b><span>lower yearly bush cost</span></div>
-          </div>
-          <p>Steel bushes stay dimensionally stable, so inserts stay aligned and the mold stops less often. Labour and downtime savings come on top.</p>
+        <div class="blk"><h4>Challenge</h4><p>Copper bushes holding the mold nut inserts wore oval from heat and load and had to be changed about 10 times a year. Inserts sank and misaligned, causing defects, rework and mold downtime.</p></div>
+        <div class="blk"><h4>Insight</h4><p>The bush only holds the nut insert in place by screw. That area has no heat transfer requirement, so copper was not needed and a change would not affect the process.</p></div>
+        <div class="blk"><h4>Action</h4><p>Replaced copper with steel bushes, 51–71% cheaper per piece, and costed the change across all 248 bushes in a full set.</p></div>
+        <div class="kpis">
+          <div><b>10 → 3</b><span>changes a year, 70% fewer</span></div>
+          <div><b>1.36M MXN</b><span>saved a year, about US$72,870</span></div>
+          <div><b>89%</b><span>lower yearly bush cost</span></div>
         </div>
-        <ul class="tools"><li>Failure analysis</li><li>Material substitution</li><li>Cost analysis</li><li>Change management</li><li>OEE</li></ul>
+        <ul class="tools"><li>Failure analysis</li><li>Material substitution</li><li>Cost analysis</li><li>Change management</li></ul>
       </div>
-      <figure>
-        <p class="fh">Bush changes a year</p>
-        <div class="bars">
-          <div class="bar"><span>Copper</span><div class="trk"><div class="fill cu" style="--w:100%"></div><span>10</span></div></div>
-          <div class="bar"><span>Steel</span><div class="trk"><div class="fill" style="--w:30%"></div><span>3</span></div></div>
-        </div>
-        <p class="fh">Yearly bush cost by size, MXN</p>
-        <div class="bars">
-          <div class="grp">
-            <div class="bar"><span>16.5 mm</span><div class="trk"><div class="fill cu" style="--w:30%"></div><span>204,160</span></div></div>
-            <div class="bar"><span></span><div class="trk"><div class="fill" style="--w:4.4%"></div><span>29,964</span></div></div>
-          </div>
-          <div class="grp">
-            <div class="bar"><span>27.5 mm</span><div class="trk"><div class="fill cu" style="--w:100%"></div><span>681,120 copper</span></div></div>
-            <div class="bar"><span></span><div class="trk"><div class="fill" style="--w:11.1%"></div><span>75,636 steel</span></div></div>
-          </div>
-          <div class="grp">
-            <div class="bar"><span>30.5 mm</span><div class="trk"><div class="fill cu" style="--w:93.9%"></div><span>639,360</span></div></div>
-            <div class="bar"><span></span><div class="trk"><div class="fill" style="--w:8.3%"></div><span>56,376</span></div></div>
-          </div>
-        </div>
-        <figcaption>A full set is 44 bushes of 16.5 mm, 132 of 27.5 mm and 72 of 30.5 mm: 152,464 MXN in copper against 53,992 in steel. A year costs 1,524,640 MXN with copper and 161,976 with steel. US$ at about 18.7 MXN per dollar.</figcaption>
-      </figure>
     </article>
 
-    <!-- Project 3 -->
-    <article class="proj">
+    <!-- cone -->
+    <article class="case flip">
+      <div class="media">
+        <div class="panel">
+          <svg viewBox="0 0 560 356" role="img" aria-labelledby="cone-t">
+            <title id="cone-t">Cross-section of the cone inserts. Before: air flows from the female insert onto the male insert shoulder and is pushed into the mating zone, forming bubbles. After: with the male insert on top, air passes through the bore and no bubbles form.</title>
+            <defs>
+              <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" style="fill:var(--bg)"/><path d="M0 0v9" style="stroke:var(--steel)" stroke-width="2"/></pattern>
+              <marker id="am" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--acc)"/></marker>
+              <g id="ins">
+                <polygon points="0,0 96,0 96,110 40,110"/><polygon points="144,0 240,0 200,110 144,110"/>
+                <polygon points="20,250 110,250 110,114 104,114 98,124 52,124"/><polygon points="220,250 130,250 130,114 136,114 142,124 188,124"/>
+              </g>
+            </defs>
+            <g font-family="IBM Plex Sans,system-ui,sans-serif" font-size="13" style="fill:var(--ink)">
+              <text x="135" y="15" text-anchor="middle" font-weight="600" font-size="14">Before: female on top</text>
+              <text x="425" y="15" text-anchor="middle" font-weight="600" font-size="14">After: male on top</text>
+              <g transform="translate(15,62)">
+                <rect x="40" y="110" width="160" height="14" style="fill:var(--bad)" opacity=".25"/>
+                <use href="#ins" fill="url(#hatch)" style="stroke:var(--ink)" stroke-width="2"/>
+                <path d="M120 -34V104" style="stroke:var(--acc)" stroke-width="4" marker-end="url(#am)"/>
+                <path d="M110 112L66 117M130 112L174 117" style="stroke:var(--acc)" stroke-width="3" marker-end="url(#am)"/>
+                <g style="stroke:var(--bad)" stroke-width="1.5" fill="#fff"><circle cx="54" cy="117" r="4"/><circle cx="186" cy="117" r="4"/><circle cx="194" cy="118" r="3"/><circle cx="46" cy="118" r="3"/></g>
+                <text x="132" y="-22">Air amplifier</text>
+                <text x="48" y="58" font-weight="600" style="paint-order:stroke;stroke:var(--alt);stroke-width:5px">Female</text>
+                <text x="48" y="200" font-weight="600" style="paint-order:stroke;stroke:var(--alt);stroke-width:5px">Male</text>
+                <text x="120" y="284" text-anchor="middle" font-weight="600" style="fill:var(--bad)">Air forced into the joint: bubbles</text>
+              </g>
+              <g transform="translate(305,62)">
+                <g transform="translate(0,250) scale(1,-1)"><use href="#ins" fill="url(#hatch)" style="stroke:var(--ink)" stroke-width="2"/></g>
+                <path d="M120 -34V262" style="stroke:var(--acc)" stroke-width="4" marker-end="url(#am)"/>
+                <text x="132" y="-22">Air amplifier</text>
+                <text x="48" y="64" font-weight="600" style="paint-order:stroke;stroke:var(--alt);stroke-width:5px">Male</text>
+                <text x="48" y="206" font-weight="600" style="paint-order:stroke;stroke:var(--alt);stroke-width:5px">Female</text>
+                <text x="120" y="284" text-anchor="middle" font-weight="600" style="fill:var(--acc)">Air passes through: no bubbles</text>
+              </g>
+            </g>
+          </svg>
+          <figcaption>Cone insert cross-section, redrawn from my root cause report. Swapping the inserts sends the air through the bore instead of into the joint.</figcaption>
+        </div>
+      </div>
+      <div>
+        <div class="meta"><span>KUS Technology</span><span>Rotational molding</span><span>36.5-gallon off-highway fuel tank</span></div>
+        <h3>Eliminated a 5–6% bubble and leak scrap rate by redesigning the mold insert</h3>
+        <div class="blk"><h4>Challenge</h4><p>About 5–6% of a new tank's production was scrapped for bubbles and leaks where the two cone inserts meet, and every startup wasted 3–5 more tanks while operators tuned the air settings.</p></div>
+        <div class="blk"><h4>Root cause</h4><p>The air amplifier at the top of the mold pushed air from the female insert onto the male insert's shoulder, deflecting it sideways into the mating zone, where it was trapped as bubbles.</p></div>
+        <div class="blk"><h4>Proof and action</h4><p>Trial 1 confirmed the bubbles; Trial 2, with the airflow reversed, produced none. I redesigned the insert geometry so the male insert sits on top, reproducing the Trial 2 airflow inside the existing mold, then validated it with production trials and leak inspection.</p></div>
+        <div class="kpis">
+          <div><b>0</b><span>bubble defects after the change</span></div>
+          <div><b>3–5</b><span>startup scrap tanks no longer lost</span></div>
+        </div>
+        <ul class="tools"><li>Root cause analysis</li><li>Controlled trials</li><li>Mold design change</li><li>Leak testing</li></ul>
+      </div>
+    </article>
+
+    <!-- dry ice -->
+    <article class="case">
+      <div class="media">
+        <div class="panel">
+          <p class="fh">Mold return to production</p>
+          <p class="lbl">Current</p>
+          <div class="flow"><span>Sandblast</span><em aria-hidden="true">→</em><span>Water wash</span><em aria-hidden="true">→</em><span>Dry</span><em aria-hidden="true">→</em><span class="bad">4–15 scrapped trials</span><em aria-hidden="true">→</em><span>Production</span></div>
+          <p class="lbl">Proposed</p>
+          <div class="flow"><span>Sandblast</span><em aria-hidden="true">→</em><span>Dry-ice blast</span><em aria-hidden="true">→</em><span>0–1 trial</span><em aria-hidden="true">→</em><span class="ok">Production</span></div>
+          <p class="fh" style="margin-top:24px">Yearly cost of post-blasting trials, US$</p>
+          <div class="bars">
+            <div class="bar"><span>Current</span><div class="trk"><div class="rng" style="--max:100%"><i style="width:71.4%"></i><i style="width:100%"></i></div><span>4,320–6,048</span></div></div>
+            <div class="bar"><span>1 trial</span><div class="trk"><div class="fill ac" style="--w:33.3%"></div><span>2,016</span></div></div>
+            <div class="bar"><span>No trial</span><div class="trk"><div class="fill ac" style="--w:19%"></div><span>1,152</span></div></div>
+          </div>
+          <figcaption>Resin and dry ice at $2/kg, 8 kg of dry ice per mold, 6 sandblasted molds a month.</figcaption>
+        </div>
+      </div>
       <div>
         <div class="meta"><span>KUS Technology</span><span>Mold surface conditioning</span><span class="tag">Proposal, Q2 2026</span></div>
         <h3>Dry-ice blasting to stop scrapping trial parts after mold sandblasting</h3>
-        <dl>
-          <dt>Problem</dt><dd>After sandblasting, molds show white patches and a rough surface. Internally blasted molds need 4–6 trial cycles and externally blasted molds 10–15 before production is stable. Each trial uses about 6 kg of resin and 1 hour, and every trial part is scrapped.</dd>
-          <dt>Root cause</dt><dd>Sand leaves an aggressive surface profile that stops the resin flowing and fusing evenly, and leftover blasting media embedded in the surface causes the white patches.</dd>
-          <dt>Proposal</dt><dd>Limit sandblasting to mold marks and post-repair work, use dry-ice blasting for appearance issues and plastic removal, and dry-ice blast right after any sandblasting. A post-blasting check confirms the mold is ready within one trial.</dd>
-        </dl>
-        <div class="res">
-          <div class="ks">
-            <div><b>≤1</b><span>trial cycle per mold, from 4–15</span></div>
-            <div><b>$2,304–4,896</b><span>projected saving a year</span></div>
-            <div><b>30–45<small> h</small></b><span>production time back a month</span></div>
-          </div>
-          <p>Projected figures from the proposal, based on 6 sandblasted molds a month. Up to 2,160–3,024 kg of trial resin a year would no longer be scrapped.</p>
+        <div class="blk"><h4>Challenge</h4><p>Sandblasted molds show white patches and a rough surface, so they need 4–6 trial cycles after internal blasting and 10–15 after external blasting. Each trial uses about 6 kg of resin and 1 hour, and every trial part is scrapped.</p></div>
+        <div class="blk"><h4>Root cause</h4><p>Sand leaves an aggressive surface profile that stops the resin fusing evenly, and leftover blasting media in the surface causes the white patches.</p></div>
+        <div class="blk"><h4>Proposal</h4><p>Limit sandblasting to mold marks and repairs, use dry-ice blasting for appearance issues and plastic removal, dry-ice blast after any sandblasting, and confirm mold readiness within one trial.</p></div>
+        <div class="kpis">
+          <div><b>≤1</b><span>trial per mold, from 4–15</span></div>
+          <div><b>$2.3–4.9k</b><span>projected saving a year</span></div>
+          <div><b>30–45 h</b><span>production time back a month</span></div>
         </div>
-        <ul class="tools"><li>Waste analysis</li><li>Cost modelling</li><li>Process redesign</li><li>OEE availability</li></ul>
+        <ul class="tools"><li>Waste analysis</li><li>Cost modelling</li><li>Process redesign</li><li>OEE</li></ul>
       </div>
-      <figure>
-        <p class="fh">Mold return to production</p>
-        <p class="lbl">Current</p>
-        <div class="flow"><span>Sandblast</span><em aria-hidden="true">→</em><span>Water wash</span><em aria-hidden="true">→</em><span>Dry</span><em aria-hidden="true">→</em><span class="bad">4–15 scrapped trials</span><em aria-hidden="true">→</em><span>Production</span></div>
-        <p class="lbl">Proposed</p>
-        <div class="flow"><span>Sandblast</span><em aria-hidden="true">→</em><span>Dry-ice blast</span><em aria-hidden="true">→</em><span>0–1 trial</span><em aria-hidden="true">→</em><span class="ok">Production</span></div>
-        <p class="fh" style="margin-top:24px">Yearly cost of post-blasting trials, US$</p>
-        <div class="bars">
-          <div class="bar"><span>Current</span><div class="trk"><div class="rng" style="--max:100%"><i style="width:71.4%"></i><i style="width:100%"></i></div><span>4,320–6,048</span></div></div>
-          <div class="bar"><span>Dry ice, 1 trial</span><div class="trk"><div class="fill ac" style="--w:33.3%"></div><span>2,016</span></div></div>
-          <div class="bar"><span>Dry ice only</span><div class="trk"><div class="fill ac" style="--w:19%"></div><span>1,152</span></div></div>
-        </div>
-        <figcaption>Resin at $2/kg and dry ice at $2/kg, 8 kg of dry ice per mold. Awaiting management approval for the trial run.</figcaption>
-      </figure>
     </article>
 
-    <!-- Launch and standard work -->
-    <div class="proj" style="display:block">
+    <!-- launches -->
+    <article class="feat">
       <div class="meta"><span>KUS Technology</span><span>Launch, APQP and standard work</span></div>
-      <h3>New products to stable production, on the IATF 16949 paperwork that keeps them there</h3>
-      <div class="lgrid">
-        <div><b>3 weeks</b><p>to install a complete rotational molding machine from scratch (Oct 2025).</p></div>
+      <h3>New products taken to stable production, with the IATF 16949 documents that keep them there</h3>
+      <div class="cards4">
         <div><b>2 + 2</b><p>new product launches and PPAP submissions, from feasibility and tooling trials to mass production.</p></div>
         <div><b>2</b><p>PFMEAs created and revised, with process flow diagrams and control plans as APQP deliverables.</p></div>
         <div><b>10–15</b><p>SOPs and work instructions written to cut variation between shifts and operators.</p></div>
+        <div><b>≈10</b><p>continuous improvement projects across molding, welding and assembly.</p></div>
       </div>
-    </div>
+    </article>
 
-    <!-- Energy -->
-    <div class="energy">
-      <article>
-        <div class="meta"><span>Armstrong International</span><span>Plant energy audit</span></div>
-        <h3>Energy audit finds 5.7 tonnes of steam lost every day</h3>
-        <p style="margin-top:14px">I audited a client's steam system, traced where energy was being wasted, and wrote the audit report with findings and corrective proposals. Once the client fixed them, about 5 t of steam a day was saved: roughly ₹20,000 a day at ₹4 per kg of steam, or about ₹7.3 million a year at full-year operation, with less fuel burned and less CO₂ released.</p>
-        <figure style="margin-top:18px">
-          <p class="fh">Steam lost per day, by cause</p>
-          <div class="sb" aria-hidden="true"><i style="--w:calc(52.6% - 2px)"></i><i style="--w:calc(21.1% - 2px)"></i><i style="--w:26.3%"></i></div>
-          <div class="sbl">
-            <span style="--w:calc(52.6% - 2px)"><b>3.0 t</b>Failed steam traps</span>
-            <span style="--w:calc(21.1% - 2px)"><b>1.2 t</b>Pipeline leaks</span>
-            <span style="--w:26.3%"><b>1.5 t</b>Failed insulation</span>
+    <!-- energy -->
+    <article class="feat">
+      <div class="two">
+        <div>
+          <div class="meta"><span>Armstrong International</span><span>Plant energy audit</span></div>
+          <h3>Energy audit found 5.7 tonnes of steam lost every day</h3>
+          <p style="margin-top:14px">I audited a client's steam system, traced where energy was being wasted, and wrote the report with findings and corrective proposals. Once the client fixed them, about 5 t of steam a day was saved: roughly ₹20,000 a day at ₹4 per kg of steam, or about ₹7.3 million a year at full-year operation.</p>
+          <div class="panel" style="margin-top:18px">
+            <p class="fh">Steam lost per day, by cause</p>
+            <div class="sb" aria-hidden="true"><i style="--w:calc(52.6% - 2px)"></i><i style="--w:calc(21.1% - 2px)"></i><i style="--w:26.3%"></i></div>
+            <div class="sbl">
+              <span style="--w:calc(52.6% - 2px)"><b>3.0 t</b>Failed steam traps</span>
+              <span style="--w:calc(21.1% - 2px)"><b>1.2 t</b>Pipeline leaks</span>
+              <span style="--w:26.3%"><b>1.5 t</b>Failed insulation</span>
+            </div>
           </div>
-        </figure>
-      </article>
-      <article>
-        <div class="meta"><span>Armstrong International</span><span>External energy audit, tyre plant, India</span></div>
-        <h3>Condensate recovery puts waste heat back into a 25 t/h boiler</h3>
-        <p style="margin-top:14px">During an external audit at a tyre manufacturing plant, I found that none of the energy in the steam condensate was being recovered. I proposed a condensate recovery system for the plant's 25 t/h oil-fired boiler. After commissioning, boiler running time and fuel consumption came down, saving the cost of producing about 12 t of steam and cutting CO₂ emissions.</p>
-        <div class="res" style="margin-top:18px">
-          <div class="ks">
-            <div><b>5<small>%</small></b><span>lower daily fuel consumption from energy audits and optimized operating parameters</span></div>
-          </div>
-          <p>Alongside the audits: waste heat recovery projects, preventive maintenance schedules to cut unplanned downtime, and scrap and first-pass-yield work driven by defect trend analysis.</p>
         </div>
-        <ul class="tools"><li>Energy auditing</li><li>Steam systems</li><li>Condensate and waste heat recovery</li><li>CO₂ reduction</li></ul>
-      </article>
-    </div>
+        <div>
+          <div class="meta"><span>Armstrong International</span><span>External audit, tyre plant, India</span></div>
+          <h3>Condensate recovery put waste heat back into a 25 t/h boiler</h3>
+          <p style="margin-top:14px">At a tyre manufacturing plant, I found that none of the energy in the steam condensate was being recovered. I proposed a condensate recovery system for the plant's 25 t/h oil-fired boiler. After commissioning, boiler running time and fuel use came down, saving the cost of producing about 12 t of steam and cutting CO₂ emissions.</p>
+          <div class="kpis">
+            <div><b>5%</b><span>lower daily fuel consumption from audits and optimized parameters</span></div>
+          </div>
+          <ul class="tools"><li>Energy auditing</li><li>Steam systems</li><li>Condensate recovery</li><li>CO₂ reduction</li></ul>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="band" id="career">
+<section class="band alt" id="experience">
   <div class="wrap">
-    <h2>From mechanical engineering to automotive launches in Mexico</h2>
-    <p class="lede">Two years optimizing energy and processes for Indian manufacturers, then a move to Monterrey to run process engineering for a Tier-1 automotive supplier.</p>
-    <div class="scale">
-      <div class="axis"><span style="--l:0%">2017</span><span style="--l:20%">2019</span><span style="--l:40%">2021</span><span style="--l:60%">2023</span><span style="--l:80%">2025</span><span style="--l:100%">2027</span></div>
-      <div class="row"><p><b>Process Engineer, KUS Technology Corporation</b><span>Monterrey, Mexico · Sep 2025 to now</span></p><div class="lane"><i class="now" style="--l:86.7%;--w:12.8%"></i></div></div>
-      <div class="row"><p><b>Energy Engineer, Armstrong International</b><span>Tamil Nadu, India · Jul 2023 to Aug 2025</span></p><div class="lane"><i style="--l:65%;--w:21.7%"></i></div></div>
-      <div class="row"><p><b>B.E. Mechanical Engineering, K. Ramakrishnan College of Technology</b><span>2020 to 2023 · CGPA 8.47/10</span></p><div class="lane"><i style="--l:30%;--w:30%"></i></div></div>
-      <div class="row"><p><b>Diploma in Mechanical Engineering, Pattukkottai Polytechnic College</b><span>2017 to 2020 · 90%</span></p><div class="lane"><i style="--l:0%;--w:30%"></i></div></div>
+    <div class="head">
+      <p class="kicker">Experience</p>
+      <h2>From energy audits in India to automotive launches in Mexico</h2>
     </div>
-
-    <div class="roles">
-      <article>
-        <h3>Process Engineer</h3>
-        <div class="meta"><span>KUS Technology Corporation</span><span>Monterrey, Mexico</span><span>Sep 2025 to now</span></div>
-        <p>Tier-1 supplier of plastic fuel and DEF tanks for heavy-duty truck, engine and off-highway OEMs. Rotational molding, blow molding, hot plate welding and assembly. Reports to the senior manufacturing manager.</p>
-        <ul>
-          <li>Supports new product launches and PPAP from manufacturing feasibility and tooling trials through process validation and mass production.</li>
-          <li>Sets master process parameters and process flows for new and existing parts to reach stable, capable production.</li>
-          <li>Leads 5-Why and fishbone root cause analysis and CAPA for recurring defects, non-conformances and customer complaints, and verifies effectiveness on the floor.</li>
-          <li>Keeps PFMEAs, control plans and work instructions current through engineering and process change requests with suppliers and internal teams.</li>
-          <li>Runs process validations and audits, and reports OEE, production KPIs and project status to management.</li>
-        </ul>
-      </article>
-      <article>
-        <h3>Energy Engineer</h3>
-        <div class="meta"><span>Armstrong International</span><span>Tamil Nadu, India</span><span>Jul 2023 to Aug 2025</span></div>
-        <p>Energy and process optimization for manufacturing plants: fuel efficiency, waste heat recovery, scrap reduction and OEE improvement. Reported to the general manager of engineering.</p>
-        <ul>
-          <li>Ran energy audits to find where energy was wasted, and wrote audit reports with findings and improvement proposals.</li>
-          <li>Cut daily fuel consumption by 5% through parameter optimization and fuel-efficient operating procedures.</li>
-          <li>Reduced scrap and raised first-pass yield by analyzing defect trends and fixing root causes.</li>
-          <li>Used PDCA, fishbone and 5-Why on recurring equipment failures and process deviations, and built preventive maintenance schedules to cut unplanned downtime.</li>
-          <li>Supported 5S, visual management and safety audits on the shop floor.</li>
-        </ul>
-      </article>
-    </div>
+    <ol class="tl">
+      <li>
+        <div class="when"><b>Sep 2025 to now</b>Monterrey, Mexico</div>
+        <div>
+          <h3>Process Engineer</h3>
+          <p class="co">KUS Technology Corporation</p>
+          <p>Tier-1 supplier of plastic fuel and DEF tanks for heavy-duty truck, engine and off-highway OEMs. Rotational molding, blow molding, hot plate welding and assembly.</p>
+          <ul>
+            <li>Support new product launches and PPAP from feasibility and tooling trials through process validation and mass production.</li>
+            <li>Set master process parameters and process flows for new and existing parts to reach stable, capable production.</li>
+            <li>Lead 5-Why and fishbone root cause analysis and CAPA for recurring defects, non-conformances and customer complaints.</li>
+            <li>Keep PFMEAs, control plans and work instructions current through engineering and process change requests.</li>
+            <li>Run process validations and audits, and report OEE, production KPIs and project status to management.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when"><b>Jul 2023 to Aug 2025</b>Tamil Nadu, India</div>
+        <div>
+          <h3>Energy Engineer</h3>
+          <p class="co">Armstrong International</p>
+          <p>Energy and process optimization for manufacturing plants: fuel efficiency, waste heat recovery, scrap reduction and OEE improvement.</p>
+          <ul>
+            <li>Ran energy audits to find where energy was wasted, and wrote audit reports with findings and improvement proposals.</li>
+            <li>Cut daily fuel consumption by 5% through parameter optimization and fuel-efficient operating procedures.</li>
+            <li>Reduced scrap and raised first-pass yield by analyzing defect trends and fixing root causes.</li>
+            <li>Used PDCA, fishbone and 5-Why on recurring equipment failures, and built preventive maintenance schedules to cut unplanned downtime.</li>
+            <li>Supported 5S, visual management and safety audits on the shop floor.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<section class="band paper" id="skills">
+<section class="band" id="skills">
   <div class="wrap">
-    <h2>Automotive core tools, structured problem solving and hands-on process knowledge</h2>
+    <div class="head">
+      <p class="kicker">Skills</p>
+      <h2>Automotive core tools, structured problem solving and hands-on process knowledge</h2>
+    </div>
     <div class="kit">
       <div><h3>Quality and core tools</h3><ul><li>APQP</li><li>PPAP</li><li>PFMEA</li><li>Control plans</li><li>MSA</li><li>SPC</li><li>IATF 16949</li><li>Process audits</li><li>CAPA</li></ul></div>
-      <div><h3>Problem solving</h3><ul><li>Root cause analysis</li><li>5-Why</li><li>Fishbone (Ishikawa)</li><li>PDCA</li><li>Trial design and validation</li></ul></div>
-      <div><h3>Lean and continuous improvement</h3><ul><li>Kaizen</li><li>5S</li><li>Visual management</li><li>Standard work and SOPs</li><li>OEE and KPI reporting</li></ul></div>
+      <div><h3>Problem solving</h3><ul><li>Root cause analysis</li><li>5-Why</li><li>Fishbone (Ishikawa)</li><li>PDCA</li><li>Trial validation</li></ul></div>
+      <div><h3>Lean and continuous improvement</h3><ul><li>Kaizen</li><li>5S</li><li>Visual management</li><li>Standard work and SOPs</li><li>OEE and KPIs</li></ul></div>
       <div><h3>Manufacturing processes</h3><ul><li>Rotational molding</li><li>Blow molding</li><li>Hot plate welding</li><li>Assembly</li><li>Mold maintenance</li><li>NPI</li></ul></div>
-      <div><h3>Energy and utilities</h3><ul><li>Energy audits</li><li>Steam traps and distribution</li><li>Condensate recovery</li><li>Waste heat recovery</li><li>Preventive maintenance</li></ul></div>
+      <div><h3>Energy and utilities</h3><ul><li>Energy audits</li><li>Steam systems</li><li>Condensate recovery</li><li>Waste heat recovery</li><li>Preventive maintenance</li></ul></div>
       <div><h3>Design software</h3><ul><li>SolidWorks</li><li>Siemens NX</li></ul></div>
     </div>
 
-    <div class="two">
+    <div class="split">
       <div class="ct">
         <h3>AIAG Core Tools self-assessment</h3>
-        <p class="lede" style="margin:8px 0 18px;font-size:15px">Completed December 2026. AIAG expects quality practitioners to score 80 or more in their prime competencies; every area cleared it.</p>
+        <p style="margin:8px 0 18px;color:var(--mute);font-size:15px">Completed December 2026. AIAG expects quality practitioners to score 80 or more in their prime competencies; every area cleared it.</p>
         <div class="bars">
           <div class="bar"><span></span><div class="trk mk"><em>80</em></div></div>
           <div class="bar"><span>Control Plan</span><div class="trk"><div class="fill" style="--w:100%"></div><span>100</span></div></div>
@@ -538,8 +482,13 @@ footer p{max-width:90ch;margin:0 0 6px}
         </div>
       </div>
       <div>
-        <h3 style="margin-bottom:12px">Certifications</h3>
-        <ul class="certs">
+        <h3 style="margin-bottom:12px">Education</h3>
+        <ul class="list">
+          <li>B.E. Mechanical Engineering<span>K. Ramakrishnan College of Technology, India · 2020 to 2023 · CGPA 8.47/10</span></li>
+          <li>Diploma in Mechanical Engineering<span>Pattukkottai Polytechnic College, India · 2017 to 2020 · 90%</span></li>
+        </ul>
+        <h3 style="margin:28px 0 12px">Certifications</h3>
+        <ul class="list">
           <li>Introduction to Abrasive Machining and Finishing Processes<span>NPTEL</span></li>
           <li>Automotive Sheet Metal Design using Siemens NX<span>Skill-Lync</span></li>
           <li>SolidWorks<span>Eduonix</span></li>
@@ -549,20 +498,25 @@ footer p{max-width:90ch;margin:0 0 6px}
   </div>
 </section>
 
-<section class="band cta" id="contact">
-  <div class="wrap">
-    <h2>Open to Quality, Manufacturing, Process and Continuous Improvement roles in Mexico and abroad</h2>
-    <p>Based in Monterrey and authorized to work in Mexico. The quickest way to reach me is by email or LinkedIn.</p>
-    <p class="mail" id="mail">venkateshsangar07@gmail.com</p>
-    <div class="btns">
-      <a class="btn dk" href="mailto:venkateshsangar07@gmail.com">Email me</a>
-      <button class="btn" type="button" id="copy">Copy email</button>
-      <a class="btn" href="https://www.linkedin.com/in/venkateshsangar" target="_blank" rel="noopener">LinkedIn profile</a>
+<section class="band dark" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker" style="color:#a9c7ff">Contact</p>
+      <h2>Open to Quality, Manufacturing, Process and Continuous Improvement roles in Mexico and abroad</h2>
+      <p style="margin-top:14px">Based in Monterrey and authorized to work in Mexico. The quickest way to reach me is by email or LinkedIn.</p>
+    </div>
+    <div>
+      <p class="mail" id="mail">venkateshsangar07@gmail.com</p>
+      <div class="btns">
+        <a class="btn pri" href="mailto:venkateshsangar07@gmail.com">Email me</a>
+        <button class="btn" type="button" id="copy">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/venkateshsangar" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
   </div>
 </section>
 
-<footer class="band" style="padding-block:24px">
+<footer class="band" style="padding-block:22px">
   <div class="wrap">
     <p>© 2026 Venkatesh Sangar. Figures come from my own improvement reports; customer, client and supplier names are left out. Results marked as a proposal are projections.</p>
   </div>
